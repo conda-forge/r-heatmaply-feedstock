@@ -3,7 +3,7 @@
 
 package:
   name: r-heatmaply
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 86f2e3cc8c286784af2b211aac855974a40e4f0910ad90343e40694dc4b66fb5
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
